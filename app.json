@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "SECRET",
+    "slug": "secret",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "splash": {
+      "backgroundColor": "#09070F"
+    },
+    "android": {
+      "package": "com.secret.social"
+    },
+    "ios": {
+      "bundleIdentifier": "com.secret.social"
+    }
+  }
+}
